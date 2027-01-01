@@ -1,226 +1,136 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Portfolio — Shamim Conceptor</title>
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Shamim Conceptor — Software Engineer</title>
+    <meta name="description" content="Shamim Conceptor is a software engineer building Flutter, Dart and web applications, with an interest in data analytics and data engineering." />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="favicon.png" type="image/png" sizes="512x512" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
+
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="logo">SOFTWARE ENGINEER</a>
-      <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
-        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </button>
-      <nav id="main-nav" class="main-nav" aria-label="Main navigation" aria-hidden="true">
-        <a href="#hero">Home</a>
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-  
-  <main>
-    <section id="hero" class="hero">
-      <div class="container hero-inner">
-        <h1>Hi, Shamim Conceptor</h1>
-        <p class="lead">A passionate Software Engineer dedicated to building clean, smart, and user-friendly digital experiences.
-          Welcome to my portfolio — explore my work, my journey, and everything I love creating.</p>
-        <p class="hero-actions">
-          <a class="btn btn-primary" href="#projects">View Projects</a>
-          <a class="btn" href="#contact">Get in touch</a>
-        </p>
-      </div>
-    </section>
-
-    <section id="about" class="about">
-      <h2>ABOUT ME</h2>
-      <div class="container about-inner">
-        <img class="profile" src="assets/shammy.png" alt="shamim" />
-        <div class="about-text">
-          <p>I am a passionate and dedicated software engineer with experience in building web and mobile applications using modern technologies. Skilled in Flutter, Dart, frontend/backend development, and API integration, I enjoy connecting applications with external services to create seamless, dynamic user experiences. I thrive on solving challenging problems, learning new technologies, and writing clean, maintainable code. My goal is to develop impactful software solutions that improve user experiences and deliver real-world results.</p>
-          <ul class="skills" aria-label="Skills">
-            <li>Flutter</li>
-            <li>Java</li>
-            <li>API Integration</li>
-            <li>Kotlin</li>
-            <li>HTML</li>
-            <li>CSS3</li>
-          </ul>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">Shamim Conceptor</a>
+            <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </button>
+            <nav id="main-nav" class="main-nav" aria-label="Main navigation" aria-hidden="true">
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="experience.html">Experience</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
         </div>
-      </div>
-    </section>
+    </header>
 
-    <section id="education" class="education">
-      <div class="container">
-        <h2>Education</h2>
-        <div class="edu-list">
-          <article class="edu-item">
-            <div class="edu-head">
-              <h3 class="edu-degree">B.B.I.T — Business Information Technology</h3>
-              <span class="edu-date">2020 — 2024</span>
+    <main>
+        <section id="hero" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <p class="eyebrow">Software Engineer</p>
+                    <h1>Shamim<br />Conceptor</h1>
+                    <p class="lead">I build mobile and web applications, with a growing interest in data analytics and data engineering.</p>
+                    <p class="hero-copy">I design and build cross-platform apps, responsive interfaces and the API integrations that connect them to external services. My main tools are Flutter, Dart, Java, Kotlin and JavaScript.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="projects.html">View Projects</a>
+                        <a class="btn" href="contact.html">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-media laptop" role="img" aria-label="Laptop screen showing code being written">
+                    <div class="laptop-lid">
+                        <div class="laptop-screen">
+                            <div class="laptop-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+                            <pre class="code" aria-hidden="true"><code><span class="code-line" style="--i:0"><span class="c-key">const</span> <span class="c-var">engineer</span> = {</span>
+<span class="code-line" style="--i:1">  <span class="c-prop">name</span>: <span class="c-str">"Shamim Conceptor"</span>,</span>
+<span class="code-line" style="--i:2">  <span class="c-prop">focus</span>: [<span class="c-str">"Flutter"</span>, <span class="c-str">"Dart"</span>, <span class="c-str">"APIs"</span>],</span>
+<span class="code-line" style="--i:3">  <span class="c-prop">interest</span>: <span class="c-str">"data engineering"</span>,</span>
+<span class="code-line" style="--i:4">};</span>
+<span class="code-line" style="--i:5">&nbsp;</span>
+<span class="code-line" style="--i:6"><span class="c-com">// build with care, ship with intent</span></span>
+<span class="code-line" style="--i:7"><span class="c-key">function</span> <span class="c-fn">buildApp</span>(idea) {</span>
+<span class="code-line" style="--i:8">  <span class="c-key">return</span> <span class="c-fn">ship</span>(<span class="c-fn">design</span>(idea));<span class="caret"></span></span>
+<span class="code-line" style="--i:9">}</span></code></pre>
+                        </div>
+                    </div>
+                    <div class="laptop-base" aria-hidden="true"></div>
+                </div>
             </div>
-            <p class="edu-school">Dedan Kimathi University of Technology — Nyeri, Kenya</p>
-            <p class="edu-desc">Focused on mobile development, algorithms, and human–computer interaction. Relevant coursework: Mobile Technologies, Data Structures, Accessibility in Computing.</p>
-          </article>
+        </section>
+
+        <section class="section" aria-labelledby="selected-title">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Selected work</p>
+                    <h2 id="selected-title">Projects</h2>
+                </div>
+                <ol class="index-list">
+                    <li>
+                        <a href="projects.html">
+                            <span class="index-num">01</span>
+                            <span class="index-name">Medical Audios</span>
+                            <span class="index-arrow" aria-hidden="true">→</span>
+                            <span class="index-desc">Medical audio apps on the Play Store, with easy-to-listen guides that help students revise anytime.</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="projects.html">
+                            <span class="index-num">02</span>
+                            <span class="index-name">Ask Giver</span>
+                            <span class="index-arrow" aria-hidden="true">→</span>
+                            <span class="index-desc">A Flutter app for giving away items you no longer need to people who can put them to good use.</span>
+                        </a>
+                    </li>
+                </ol>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <p class="footer-name">Shamim Conceptor</p>
+                <p class="footer-tag">Software engineer building clean, useful digital experiences with Flutter, Dart and modern web tech.</p>
+            </div>
+
+            <nav class="footer-links" aria-label="Footer navigation">
+                <h4 class="footer-head">Explore</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="experience.html">Experience</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="footer-links">
+                <h4 class="footer-head">Get in touch</h4>
+                <a href="mailto:conceptorshamim@gmail.com">conceptorshamim@gmail.com</a>
+                <a href="tel:+254799656213">+254 799 656 213</a>
+                <a href="https://www.linkedin.com/in/obara-shammim-559a3b306" rel="noopener">LinkedIn</a>
+                <a href="https://github.com/conceptorsha" rel="noopener">GitHub</a>
+            </div>
         </div>
-      </div>
-    </section>
 
-    <section id="experience" class="experience">
-      <div class="container">
-        <h2>Experience</h2>
-        <div class="exp-list">
-          <article class="exp-item">
-            <div class="exp-head">
-              <h3 class="exp-role">Frontend Developer (Intern)</h3>
-              <span class="exp-date">Jun 2023 — Aug 2023</span>
-            </div>
-            <p class="exp-company">Kobby Technologies</p>
-            <ul class="exp-bullets">
-              <li>Built responsive UI components with semantic HTML and modern CSS (Flexbox & Grid).</li>
-              <li>Improved page load performance by optimizing images and reducing CSS bundle size.</li>
-              <li>Collaborated with designers to implement accessible forms and keyboard navigation.</li>
-              <li>Use Git/GitHub for version control, branching, and code reviews.</li>
-               <li>Tools & Collaboration: Use Android Studio, Xcode, VS Code, Git, and follow Agile/Scrum practices</li>
-            </ul>
-            </ul>
-          </article>
-          <article class="exp-item">
-            <div class="exp-head">
-              <h3 class="exp-role">Software Engineer</h3>
-              <span class="exp-date">Jun 2024 —Jan 2025</span>
-            </div>
-            <p class="exp-company">Buntulabs Technologies</p>
-            <ul class="exp-bullets">
-              <li>Develop and maintain mobile applications using modern framework Flutter.</li>
-              <li>Android Development: Build flutter apps using Java and Kotlin with Material Design</li>
-              <li>Backend & API Integration: Work with RESTful APIs, GraphQL, Firebase, AWS</li>
-              <li>Database & Storage: Manage data using mySQL, MONGO DB, Core Data</li>
-            </ul>
-          </article>
-
-          <article class="exp-item">
-            <div class="exp-head">
-              <h3 class="exp-role">Freelance Mobile Developer</h3>
-              <span class="exp-date">2022 — Present</span>
-            </div>
-            <p class="exp-company">Freelancing</p>
-            <ul class="exp-bullets">
-              <li>Delivered several client projects using Flutter (mobile) and responsive web templates.</li>
-              <li>Integrated REST APIs and payment gateways; handled deployment and basic DevOps tasks.</li>
-              <li>Debug, test, and optimize mobile performance to ensure smooth user experiences.</li>
-              <li>Deployment & CI/CD: Release apps on Google Play Store and Apple App Store, set up CI/CD pipelines</li>
-              <li>UI/UX & Animations: Design responsive interfaces, implement smooth animations and transitions</li>
-            </ul>
-          </article>
+        <div class="container footer-bottom">
+            <p>© <span id="year"></span> Shamim Conceptor. All rights reserved.</p>
+            <a class="footer-top" href="#">Back to top ↑</a>
         </div>
-      </div>
-    </section>
+    </footer>
 
-    <section id="projects" class="projects">
-      <div class="container">
-        <h2>PROJECTS</h2>
-        <div class="projects-grid">
-          <article class="project-card">
-            <div class="card-body">
-              <h3>MEDICAL AUDIOS</h3>
-              <p class="tech">Flutter Dart</p>
-              <p>Medical audio apps on the Play Store provide students with easy-to-listen guides on medical topics, helping them learn complex concepts, revise efficiently, and study anytime, anywhere.</p>
-              <div class="project-images">
-                <img src="assets/MED.png" alt="Medical audio main" />
-                <img src="assets/med2.png" alt="Medical audio alternate" />
-                <img src="assets/med4.png" alt="Medical audio landing" />
-              </div>
-              <p>
-                <a 
-                  class="card-link"
-                  href="https://play.google.com/store/apps/details?id=com.buntulabs.medical_audios&hl=en"
-                  target="_blank" rel="noopener"
-                >View project</a>
-              </p>
-            </div>
-          </article>
-          <article class="project-card">
-            <div class="card-body">
-              <h3>ASK GIVER</h3>
-              <p class="tech">Flutter App</p>
-              <p>AskGiver is a mobile app designed to make giving simple and meaningful. It allows people to donate items they no longer need, helping them reach others who can make good use of them. By connecting donors and recipients in a safe and easy-to-use platform, AskGiver encourages sharing, reduces waste, and promotes a culture of generosity within the community.</p>
-              <div class="project-images">
-                <img src="assets/ask4 (1).png" alt="ASKGIVER main" />
-                <img src="assets/ask2 (1).png" alt="ASKGIVER alternate" />
-                <img src="assets/ask3 (1).png" alt="ASKGIVERlanding" />
-              </div>
-              <!-- <p>
-                <a 
-                  class="card-link"
-                  href="https://play.google.com/store/apps/details?id=com.buntulabs.medical_audios&hl=en"
-                  target="_blank" rel="noopener"
-                >View project</a>
-              </p> -->
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="contact-section">
-      <div class="container contact-inner">
-        <div class="contact-card">
-          <h2>Let's Work Together</h2>
-          <p>
-            Got an idea, a challenge, or a cool project you want to bring to life?<br>
-            Let’s connect — I’m always excited to collaborate and create something amazing together!
-          </p>
-          <div class="contact-actions">
-            <a 
-              href="https://mail.google.com/mail/?view=cm&fs=1&to=conceptorshamim@gmail.com"
-              class="contact-email"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Email Me
-            </a>
-            <a href="tel:+254799656213" class="contact-phone-btn">
-              Call Now
-            </a>
-          </div>
-          <div class="contact-details">
-            <span class="detail-label">Email:</span>
-            <span class="detail-value">conceptorshamim@gmail.com</span>
-            <br>
-            <span class="detail-label">Phone:</span>
-            <span class="detail-value">+254799656213</span>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© <span id="year"></span> Shamim Conceptor</p>
-  
-      <p class="social">
-        <a href="https://github.com/conceptorsha" aria-label="GitHub" rel="noopener">
-          <i class="fab fa-github"></i>
-        </a>
-        <a href="https://www.linkedin.com/in/obara-shammim-559a3b306" aria-label="LinkedIn">
-          <i class="fab fa-linkedin"></i>
-        </a>
-      </p>
-    </div>
-  </footer>
-  
-  
-  <script src="script.js" defer></script>
+    <script src="script.js" defer></script>
 </body>
+
 </html>
