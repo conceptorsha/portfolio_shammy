@@ -187,7 +187,7 @@ p { margin: 0 0 1rem; }
 }
 
 /* ---------- Hero ---------- */
-.hero { padding: clamp(3.5rem, 9vw, 7rem) 0 clamp(4rem, 8vw, 6rem); }
+.hero { padding: clamp(2.25rem, 5vw, 4rem) 0 clamp(2.5rem, 5vw, 3.5rem); }
 
 .hero-grid {
   display: grid;
@@ -298,7 +298,7 @@ p { margin: 0 0 1rem; }
 
 /* ---------- Sections ---------- */
 .section {
-  padding: clamp(4rem, 9vw, 7rem) 0;
+  padding: clamp(2.5rem, 5vw, 4rem) 0;
 }
 
 .section-head {
@@ -306,16 +306,16 @@ p { margin: 0 0 1rem; }
   grid-template-columns: 200px 1fr;
   gap: 2rem;
   align-items: baseline;
-  margin-bottom: 3rem;
+  margin-bottom: 2rem;
 }
 .section-head .eyebrow { margin: 0; }
 
 @media (max-width: 700px) {
-  .section-head { grid-template-columns: 1fr; gap: 0.6rem; margin-bottom: 2rem; }
+  .section-head { grid-template-columns: 1fr; gap: 0.6rem; margin-bottom: 1.5rem; }
 }
 
 /* Inner page heading */
-.page-head { padding: clamp(3.5rem, 8vw, 6rem) 0 clamp(2.5rem, 5vw, 4rem); }
+.page-head { padding: clamp(2.25rem, 5vw, 3.5rem) 0 clamp(1.5rem, 3vw, 2.25rem); }
 .page-title { font-size: clamp(2.75rem, 6vw, 4.5rem); }
 .page-intro {
   max-width: 56ch;
@@ -326,7 +326,6 @@ p { margin: 0 0 1rem; }
 
 /* ---------- Index: selected work ---------- */
 .index-list { list-style: none; margin: 0; padding: 0; }
-.index-list li + li { border-top: 1px solid var(--line); }
 
 .index-list a {
   display: grid;
@@ -384,7 +383,6 @@ p { margin: 0 0 1rem; }
   gap: 2rem;
   padding: 1.1rem 0;
 }
-.skill-row + .skill-row,
 .edu-item + .edu-item,
 .exp-item + .exp-item { border-top: 1px solid var(--line); }
 
@@ -483,6 +481,7 @@ p { margin: 0 0 1rem; }
 }
 
 .project-desc { color: var(--charcoal); }
+.project-role { margin: 0.75rem 0 0; font-size: 0.95rem; color: var(--text-muted); }
 
 .card-link {
   display: inline-block;
@@ -498,25 +497,62 @@ p { margin: 0 0 1rem; }
 }
 .card-link:hover { background: var(--charcoal); color: var(--cream); }
 
+/* Phone fan: three screenshots, centre one in front. No backing panel. */
 .project-images {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.6rem;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 1rem 2rem;
 }
 .project-images img {
-  width: 100%;
-  aspect-ratio: 9 / 16;
+  --tilt: 0deg;
+  --shift: 0%;
+  flex: 0 0 auto;
+  width: 34%;
+  aspect-ratio: 9 / 19;
   object-fit: cover;
-  background: var(--sand);
-  border: 1px solid var(--line);
-  border-radius: 16px;
+  object-position: top;
+  background: var(--charcoal);
+  border: 6px solid var(--charcoal);
+  border-radius: 30px;
+  box-shadow: 0 14px 28px rgba(62, 62, 62, 0.22);
   cursor: zoom-in;
-  transition: transform 0.3s ease;
+  transform-origin: 50% 80%;
+  transform: rotate(var(--tilt)) translateX(var(--shift));
 }
-.project-images img:hover { transform: translateY(-2px); }
+.project-images img:nth-child(1) { --tilt: -9deg; --shift: 8%; z-index: 1; --d: 0.2s; }
+.project-images img:nth-child(2) { width: 40%; z-index: 3; --d: 0s; }
+.project-images img:nth-child(3) { --tilt: 9deg; --shift: -8%; z-index: 1; --d: 0.4s; }
+
+/* Entrance: the phones fan out from the centre once the card scrolls into view
+   (script.js adds .in), then drift gently. Paused on hover. */
+.project-card.in .project-images img {
+  animation:
+    phoneFan 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d) both,
+    phoneFloat 6s ease-in-out calc(var(--d) + 0.9s) infinite;
+}
+.project-images:hover img { animation-play-state: paused; }
+
+@keyframes phoneFan {
+  from { opacity: 0; transform: translateY(40px) rotate(0deg) translateX(0); }
+  to   { opacity: 1; transform: rotate(var(--tilt)) translateX(var(--shift)); }
+}
+@keyframes phoneFloat {
+  0%, 100% { transform: rotate(var(--tilt)) translateX(var(--shift)) translateY(0); }
+  50%      { transform: rotate(var(--tilt)) translateX(var(--shift)) translateY(-10px); }
+}
 
 @media (max-width: 860px) {
   .project-card { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .project-images { padding: 2rem 0.75rem 1.5rem; gap: 0; }
+  .project-images img { width: 30%; border-width: 4px; border-radius: 22px; }
+  .project-images img:nth-child(2) { width: 36%; }
+  .project-images img:nth-child(1) { --tilt: -6deg; --shift: 6%; }
+  .project-images img:nth-child(3) { --tilt: 6deg; --shift: -6%; }
 }
 
 /* ---------- Contact ---------- */
